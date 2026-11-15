@@ -6,8 +6,17 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
     <copyright>&amp;copy; 2026 Tobias Gerstenberg</copyright>
-    <lastBuildDate>Sat, 10 Oct 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 15 Nov 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="/" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>A computational framework for understanding embodied plans</title>
+      <link>https://cicl.stanford.edu/publication/shah2026computational/</link>
+      <pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://cicl.stanford.edu/publication/shah2026computational/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>Making good decisions with counterfactuals</title>
@@ -132,15 +141,6 @@
       <pubDate>Sat, 09 May 2026 00:00:00 +0000</pubDate>
       
       <guid>https://cicl.stanford.edu/publication/yang2026chopped/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>How to make a reasonable person</title>
-      <link>https://cicl.stanford.edu/publication/wu2026how/</link>
-      <pubDate>Sat, 09 May 2026 00:00:00 +0000</pubDate>
-      
-      <guid>https://cicl.stanford.edu/publication/wu2026how/</guid>
       <description></description>
     </item>
     
