@@ -128,6 +128,12 @@ weight = 3
     description = "I'm interested in problems at the intersection of LLMs and causality. My work explores how to improve causal cognition and counterfactual reasoning in large language models, with the goal of making them more safe and robust. I like ginger chai."	
 
 [[member]]
+	id = "Ole Hennig"
+	position = "Visitor"
+	email = "hennig@stanford.edu"
+	description = "I’m interested in human-AI collaboration and want to help build AI that makes people more capable, not more dependent. Currently, I am looking at how working with AI shapes people’s learning."
+
+[[member]]
 	id = "Xi Jia (Laura) Zhou"
 	position = "Lab Affiliate"
 	image = "xi_jia_zhou.jpg"
