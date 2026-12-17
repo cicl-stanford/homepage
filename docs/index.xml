@@ -6,8 +6,17 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
     <copyright>&amp;copy; 2026 Tobias Gerstenberg</copyright>
-    <lastBuildDate>Sun, 15 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="/" rel="self" type="application/rss+xml" />
+    
+    <item>
+      <title>From retrieving information to reasoning with AI: Exploring different interaction modalities to support human-AI coordination in clinical decision-making</title>
+      <link>https://cicl.stanford.edu/publication/rahdari2026retrieving/</link>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://cicl.stanford.edu/publication/rahdari2026retrieving/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>A computational framework for understanding embodied plans</title>
@@ -132,15 +141,6 @@
       <pubDate>Sat, 09 May 2026 00:00:00 +0000</pubDate>
       
       <guid>https://cicl.stanford.edu/publication/navarre2026explaining/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>From chopped to cooked: Design and inference in physical environments</title>
-      <link>https://cicl.stanford.edu/publication/yang2026chopped/</link>
-      <pubDate>Sat, 09 May 2026 00:00:00 +0000</pubDate>
-      
-      <guid>https://cicl.stanford.edu/publication/yang2026chopped/</guid>
       <description></description>
     </item>
     
